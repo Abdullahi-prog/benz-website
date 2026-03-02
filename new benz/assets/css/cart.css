@@ -1,0 +1,155 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#0f0f0f;
+    color:white;
+    min-height:100vh;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:black;
+    flex-wrap:wrap;
+}
+
+.logo span{color:#e50914;}
+
+.back-btn{
+    color:white;
+    text-decoration:none;
+    font-weight:600;
+}
+
+.checkout-container{
+    display:flex;
+    justify-content:space-between;
+    padding:80px 8%;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+.cart-section,
+.payment-section{
+    flex:1;
+    min-width:300px;
+    background:#1a1a1a;
+    padding:30px;
+    border-radius:10px;
+}
+
+.cart-section h2,
+.payment-section h2{
+    margin-bottom:20px;
+    border-bottom:1px solid #333;
+    padding-bottom:10px;
+}
+
+.cart-item{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+    border-bottom:1px solid #333;
+    padding-bottom:10px;
+    gap:10px;
+}
+
+.cart-item div:first-child{
+    flex:1;
+}
+
+.cart-item div:first-child h4{
+    font-size:16px;
+    margin-bottom:5px;
+}
+
+.cart-item div:first-child p,
+.cart-item div:first-child small{
+    font-size:14px;
+    opacity:0.8;
+}
+
+.cart-item button{
+    background:#e50914;
+    border:none;
+    color:white;
+    padding:5px 10px;
+    cursor:pointer;
+    border-radius:5px;
+    font-size:14px;
+}
+
+input{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:none;
+    border-radius:5px;
+}
+
+.pay-btn{
+    width:100%;
+    padding:12px;
+    background:#e50914;
+    border:none;
+    color:white;
+    cursor:pointer;
+    margin-top:10px;
+    border-radius:5px;
+    font-weight:600;
+    font-size:16px;
+}
+
+.note{
+    font-size:12px;
+    opacity:0.6;
+    margin-top:10px;
+}
+
+/* RESPONSIVE */
+@media(max-width:1024px){
+    .checkout-container{
+        flex-direction:column;
+        padding:40px 5%;
+        gap:30px;
+    }
+}
+
+@media(max-width:768px){
+    nav{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:10px;
+    }
+
+    .cart-item{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+    .cart-item button{
+        margin:5px 5px 0 0;
+    }
+}
+
+@media(max-width:480px){
+    h2,h3,h4,p{
+        font-size:smaller;
+    }
+
+    input, .pay-btn{
+        font-size:14px;
+    }
+
+    .back-btn{
+        font-size:14px;
+    }
+}

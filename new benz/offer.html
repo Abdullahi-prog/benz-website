@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Get Offer | Adam Motors</title>
+<link rel="stylesheet" href="assets/css/offer.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav>
+    <div class="logo">Adam<span>Motors</span></div>
+
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#inventory">Inventory</a></li>
+        <li><a href="cart.html">Checkout</a></li>
+    </ul>
+</nav>
+
+<section class="offer-hero">
+    <div class="hero-content">
+        <h1>Get Your Personalized Offer</h1>
+        <p>Receive exclusive pricing and financing options tailored to you.</p>
+    </div>
+</section>
+
+<section class="offer-section">
+    <div class="offer-container">
+
+        <div class="offer-form-container">
+            <h2>Request Your Offer</h2>
+
+            <form class="offer-form">
+                <input type="text" placeholder="Full Name" required>
+                <input type="email" placeholder="Email Address" required>
+                <input type="tel" placeholder="Phone Number" required>
+
+                <select required>
+                    <option value="">Select Vehicle</option>
+                    <option>Mercedes AMG</option>
+                    <option>BMW M4</option>
+                    <option>Audi R8</option>
+                    <option>Range Rover Sport</option>
+                </select>
+
+                <input type="number" id="price" placeholder="Vehicle Price ($)" required>
+                <input type="number" id="downPayment" placeholder="Down Payment ($)" required>
+
+                <select id="term" required>
+                    <option value="">Select Financing Term</option>
+                    <option value="24">24 Months</option>
+                    <option value="36">36 Months</option>
+                    <option value="48">48 Months</option>
+                    <option value="60">60 Months</option>
+                </select>
+
+                <div class="monthly-payment">
+                    Estimated Monthly Payment: <span id="monthlyAmount">$0</span>
+                </div>
+
+                <button type="submit" class="btn primary">
+                    Get My Exclusive Offer
+                </button>
+            </form>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Adam Motors. All rights reserved.</p>
+</footer>
+
+<script src="assets/js/offer.js"></script>
+</body>
+</html>

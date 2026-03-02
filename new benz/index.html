@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adam Motors | Premium Cars</title>
+<link rel="stylesheet" href="assets/css/index.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav>
+    <div class="logo">Adam<span>Motors</span></div>
+
+    <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#inventory">Inventory</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="cart.html" class="checkout-link">Checkout</a></li>
+    </ul>
+
+    <div class="cart">
+        🛒 <span id="cart-count">0</span>
+    </div>
+
+    <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</nav>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>Luxury Driving Experience</h1>
+        <p>Premium performance vehicles tailored for you.</p>
+        <button class="btn primary" onclick="window.location.href='cart.html'">Go to Checkout</button>
+    <button class="btn secondary" onclick="window.location.href='offer.html'">
+    Get Offer
+</button>
+    </div>
+</section>
+
+<section class="inventory" id="inventory">
+    <h2>Featured Vehicles</h2>
+
+    <div class="carousel-container">
+        <button class="carousel-btn left">&#10094;</button>
+
+        <div class="carousel-track">
+
+            <!-- CARDS -->
+            <div class="car-card" data-name="Mercedes AMG" data-price="85000">
+                <img src="assets/images/mercedes-amg.jpg">
+                <h3>Mercedes AMG</h3>
+                <p>$85,000</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+
+            <div class="car-card" data-name="BMW M4" data-price="72000">
+                <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d">
+                <h3>BMW M4</h3>
+                <p>$72,000</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+
+            <div class="car-card" data-name="Audi R8" data-price="140000">
+                <img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c">
+                <h3>Audi R8</h3>
+                <p>$140,000</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+
+            <div class="car-card" data-name="Range Rover Sport" data-price="95000">
+                <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70">
+                <h3>Range Rover Sport</h3>
+                <p>$95,000</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+
+        </div>
+
+        <button class="carousel-btn right">&#10095;</button>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <form>
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email Address" required>
+        <textarea placeholder="Message"></textarea>
+        <button type="submit" class="btn primary">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Adam Motors. All rights reserved.</p>
+</footer>
+
+<script src="assets/js/index.js"></script>
+</body>
+</html>

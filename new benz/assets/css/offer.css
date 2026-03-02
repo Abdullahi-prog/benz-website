@@ -1,0 +1,144 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f5f5f5;
+    color: #222;
+}
+
+/* NAV */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.logo span {
+    color: #c0392b;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+/* HERO */
+.offer-hero {
+    padding: 80px 10%;
+    text-align: center;
+    background: white;
+}
+
+.offer-hero h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.offer-hero p {
+    color: #666;
+}
+
+/* FORM SECTION */
+.offer-section {
+    padding: 60px 10%;
+}
+
+.offer-container {
+    max-width: 600px;
+    margin: auto;
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.offer-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.offer-form input,
+.offer-form select {
+    padding: 14px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    font-size: 15px;
+}
+
+.offer-form input:focus,
+.offer-form select:focus {
+    outline: none;
+    border-color: #c0392b;
+}
+
+.monthly-payment {
+    margin-top: 10px;
+    font-weight: 600;
+}
+
+.btn.primary {
+    margin-top: 15px;
+    padding: 14px;
+    border: none;
+    background: #c0392b;
+    color: white;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn.primary:hover {
+    background: #a93226;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 25px;
+    background: white;
+    margin-top: 60px;
+    font-size: 14px;
+    color: #777;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .offer-hero h1 {
+        font-size: 26px;
+    }
+
+    .offer-container {
+        padding: 25px;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        align-items: center;
+    }
+}
